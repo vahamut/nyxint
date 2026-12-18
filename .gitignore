@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.cache.pkl
+.venv/
+run.sh
+cal-daemon.sh
+playground/
